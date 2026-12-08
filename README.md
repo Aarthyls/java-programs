@@ -1,2 +1,2 @@
 # java-programs
-my first repository on githubJava practice programs covering Core Java, OOP, arrays, strings and problem-solving
+my first repository on github Java practice programs covering Core Java, OOP, arrays, strings and problem-solving
